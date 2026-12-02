@@ -26,12 +26,12 @@ This adapter was built end-to-end on local consumer AMD hardware (**AMD Ryzen 9 
 
 ## Quickstart Usage (`llama.cpp`)
 
-Designed for **`Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf`** (or compatible `Qwen3.5-9B` GGUF builds).
+Designed for the base **`Qwen3.5-9B`** model in GGUF format.
 
 ### Run With `llama-server`
 ```bash
 llama-server \
-  -m /models/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf \
+  -m /models/Qwen3.5-9B-Q4_K_M.gguf \
   --lora /models/adapters/humanlike-lora.gguf \
   --reasoning-budget 0 \
   --host 0.0.0.0 --port 8080 \
